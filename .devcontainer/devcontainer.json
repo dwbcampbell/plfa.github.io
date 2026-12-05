@@ -1,0 +1,16 @@
+{
+  "name": "PLFA (Agda 2.7.0.1)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "containerEnv": {
+    "AGDA_DIR": "/home/vscode/.agda"
+  },
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin"
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["banacorn.agda-mode"]
+    }
+  }
+}
