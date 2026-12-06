@@ -8,6 +8,7 @@
     "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin"
   },
   "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "/home/vscode/.local/bin/agda --version > /dev/null",
   "customizations": {
     "vscode": {
       "extensions": ["banacorn.agda-mode", "anthropic.claude-code"]
