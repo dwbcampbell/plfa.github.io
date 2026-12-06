@@ -10,7 +10,7 @@
   "postCreateCommand": "bash .devcontainer/setup.sh",
   "customizations": {
     "vscode": {
-      "extensions": ["banacorn.agda-mode"]
+      "extensions": ["banacorn.agda-mode", "anthropic.claude-code"]
     }
   }
 }
